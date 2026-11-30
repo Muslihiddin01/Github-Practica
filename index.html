@@ -1,11 +1,87 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101a2c">
+  <title>ChinaExpress — доставка из Китая</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
+  <div class="announcement"><span class="pulse"></span><span data-i18n="announcement">Надёжная доставка товаров из Китая в Таджикистан</span><span class="announce-right">CHINA → TAJIKISTAN</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ChinaExpress home">
+      <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 22.5 20 6l15 16.5-15 11z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 22h16M20 14v16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+      <span>China<span class="brand-light">Express</span><small>LOGISTICS • SINCE 2026</small></span>
+    </a>
+    <nav class="main-nav">
+      <a href="#services" data-i18n="navServices">Услуги</a><a href="#tracking" data-i18n="navTracking">Отслеживание</a><a href="#how" data-i18n="navHow">Как это работает</a><a href="#reviews" data-i18n="navReviews">Отзывы</a>
+    </nav>
+    <div class="header-actions">
+      <select id="language" aria-label="Language"><option value="ru">RU</option><option value="tj">TJ</option><option value="en">EN</option></select>
+      <button class="icon-button" id="openCart" aria-label="Open cart"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6M10 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM18 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg><b id="cartCount">0</b></button>
+      <button class="btn btn-dark btn-small" id="openAccount" data-i18n="login">Войти</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div><div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">ВАШ МОСТ МЕЖДУ КИТАЕМ И ТАДЖИКИСТАНОМ</span></div>
+        <h1 data-i18n="heroTitle">Покупайте в Китае.<br><em>Получайте легко.</em></h1>
+        <p class="hero-copy" data-i18n="heroText">Мы делаем доставку понятной: от адреса нашего склада в Китае до вашей двери. Следите за каждым этапом в личном кабинете.</p>
+        <div class="hero-buttons"><a class="btn btn-gold" href="#tracking" data-i18n="trackParcel">Отследить посылку <span>↗</span></a><a class="text-link" href="#how" data-i18n="learnMore">Как это работает <span>→</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><i>CE</i><i>✓</i><i>+</i></div><span data-i18n="heroProof">Ваши покупки — под контролем на каждом этапе</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="route-label route-cn"><span class="flag">🇨🇳</span><span>CHINA<small>WAREHOUSE</small></span></div>
+        <div class="route-label route-tj"><span class="flag">🇹🇯</span><span>TAJIKISTAN<small>YOUR ADDRESS</small></span></div>
+        <div class="parcel-art"><div class="parcel-top"></div><div class="parcel-front"><span>CE</span><div class="parcel-tape"></div><small>CHINA EXPRESS</small></div><div class="parcel-side"></div><div class="parcel-stamp">FRAGILE<br>HANDLE WITH CARE</div></div>
+        <div class="floating-card card-delivery"><span class="mini-icon">✦</span><span><b data-i18n="secureDelivery">Надёжная доставка</b><small data-i18n="secureSub">От склада до двери</small></span><span class="check">✓</span></div>
+        <div class="floating-card card-time"><span class="time-icon">◷</span><span><b>12–20 <small data-i18n="days">дней</small></b><small data-i18n="avgTime">Ориентировочный срок</small></span></div>
+      </div>
+      <div class="hero-bottom"><span>01 / 04</span><span class="hero-bottom-line"></span><span data-i18n="heroBottom">ЛОГИСТИКА НОВОГО УРОВНЯ</span></div>
+    </section>
+
+    <section class="trust-strip"><div><b>01</b><span data-i18n="trust1">Прозрачные статусы</span></div><div><b>02</b><span data-i18n="trust2">Удобный личный кабинет</span></div><div><b>03</b><span data-i18n="trust3">Поддержка клиентов</span></div><div><b>04</b><span data-i18n="trust4">Понятный процесс</span></div></section>
+
+    <section class="section tracking-section" id="tracking">
+      <div class="section-heading"><div><div class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span><span data-i18n="trackingEyebrow">ВСЁ ПОД КОНТРОЛЕМ</span></div><h2 data-i18n="trackingTitle">Где ваша <em>посылка?</em></h2></div><p data-i18n="trackingDesc">Введите трек-номер, чтобы увидеть текущий статус и путь вашего заказа.</p></div>
+      <div class="tracking-box"><div class="tracking-input-wrap"><span class="search-icon">⌕</span><input id="trackingInput" placeholder="Например, CE2026-001" autocomplete="off"><button class="btn btn-dark" id="trackBtn" data-i18n="trackBtn">Отследить <span>→</span></button></div><div class="tracking-hint"><span>ⓘ</span><span data-i18n="demoHint">Демо-номер для проверки: CE2026-001</span></div><div id="trackingResult" class="tracking-result hidden"></div></div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading"><div><div class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span><span data-i18n="servicesEyebrow">ЧТО МЫ ДЕЛАЕМ</span></div><h2 data-i18n="servicesTitle">Больше, чем <em>доставка.</em></h2></div><p data-i18n="servicesDesc">Сервис, который помогает управлять покупками из Китая без лишних сложностей.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">⌖</div><span class="service-number">01</span><h3 data-i18n="service1Title">Адрес склада в Китае</h3><p data-i18n="service1Text">Получите персональный адрес склада и укажите его при заказе в китайском магазине.</p><a href="#account" class="service-link" data-open-account data-i18n="serviceLink">Открыть кабинет ↗</a></article>
+        <article class="service-card featured"><div class="service-icon">▣</div><span class="service-number">02</span><h3 data-i18n="service2Title">Отслеживание груза</h3><p data-i18n="service2Text">Проверяйте, где находится посылка: на складе, в пути или уже в пункте выдачи.</p><a href="#tracking" class="service-link" data-i18n="serviceLink">Открыть отслеживание ↗</a></article>
+        <article class="service-card"><div class="service-icon">⌂</div><span class="service-number">03</span><h3 data-i18n="service3Title">Доставка до двери</h3><p data-i18n="service3Text">Сохраните домашний адрес в профиле и упростите получение следующих заказов.</p><a href="#account" class="service-link" data-open-account data-i18n="serviceLink">Добавить адрес ↗</a></article>
+      </div>
+    </section>
+
+    <section class="dark-band" id="how"><div class="dark-band-inner"><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="howEyebrow">ПРОСТО. ПОНЯТНО. УДОБНО.</span></div><h2 data-i18n="howTitle">От покупки до получения —<br><em>всего несколько шагов.</em></h2><div class="steps"><div class="step"><span>01</span><div class="step-icon">↗</div><h3 data-i18n="step1Title">Зарегистрируйтесь</h3><p data-i18n="step1Text">Создайте аккаунт и получите адрес склада в Китае.</p></div><div class="step"><span>02</span><div class="step-icon">▤</div><h3 data-i18n="step2Title">Добавьте посылку</h3><p data-i18n="step2Text">Укажите трек-номер заказа из магазина.</p></div><div class="step"><span>03</span><div class="step-icon">⇢</div><h3 data-i18n="step3Title">Следите за путём</h3><p data-i18n="step3Text">Получайте обновления при изменении статуса.</p></div><div class="step"><span>04</span><div class="step-icon">⌂</div><h3 data-i18n="step4Title">Заберите заказ</h3><p data-i18n="step4Text">Получите груз в пункте выдачи или у двери.</p></div></div></div></section>
+
+    <section class="section order-section"><div class="order-card"><div><div class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span><span data-i18n="quickEyebrow">БЫСТРЫЙ ДОСТУП</span></div><h2 data-i18n="quickTitle">Ваши заказы.<br><em>В одном месте.</em></h2><p data-i18n="quickText">Добавьте посылку в личном кабинете, сохраните адрес и возвращайтесь к статусам в любое время.</p><button class="btn btn-dark" id="quickAccount" data-i18n="createAccount">Создать аккаунт <span>→</span></button></div><div class="order-illustration"><div class="phone-mock"><div class="phone-top"></div><div class="phone-title">My parcels <span>•••</span></div><div class="phone-parcel"><i>▣</i><span><b>CE2026-001</b><small>On the way</small></span><strong>↗</strong></div><div class="phone-progress"><i></i></div><div class="phone-parcel"><i>▣</i><span><b>CE2026-002</b><small>At warehouse</small></span><strong>⌂</strong></div><div class="phone-progress muted"><i></i></div><div class="phone-bottom"></div></div><div class="gold-orb"></div></div></div></section>
+
+    <section class="section reviews-section" id="reviews"><div class="section-heading"><div><div class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span><span data-i18n="reviewsEyebrow">ДОВЕРИЕ ВАЖНО</span></div><h2 data-i18n="reviewsTitle">Слова наших <em>клиентов.</em></h2></div><button class="btn btn-outline" id="writeReview" data-i18n="leaveReview">Оставить отзыв +</button></div><div class="reviews-grid" id="reviewsGrid"><article class="review-card"><div class="stars">★★★★★</div><p data-i18n="review1">«Удобно, что можно проверить статус посылки и не писать каждый раз менеджеру. Всё понятно.»</p><div class="review-author"><span class="author-avatar">М</span><span><b>Мадина</b><small data-i18n="demoReview">Демо-отзыв</small></span><span class="review-date">12.10.26</span></div></article><article class="review-card"><div class="stars">★★★★★</div><p data-i18n="review2">«Наконец-то все заказы и адреса собраны в одном месте. Интерфейс простой и приятный.»</p><div class="review-author"><span class="author-avatar avatar-blue">А</span><span><b>Алишер</b><small data-i18n="demoReview">Демо-отзыв</small></span><span class="review-date">08.10.26</span></div></article><article class="review-card review-invite"><div class="invite-icon">✧</div><h3 data-i18n="reviewInviteTitle">Ваш опыт важен</h3><p data-i18n="reviewInviteText">Поделитесь впечатлением и помогите нам стать лучше.</p><button class="text-link" id="writeReview2" data-i18n="writeNow">Написать отзыв →</button></article></div></section>
+
+    <section class="section lucky-section"><div class="lucky-card"><div class="lucky-copy"><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="luckyEyebrow">МАЛЕНЬКИЙ СЮРПРИЗ</span></div><h2 data-i18n="luckyTitle">Удача любит<br><em>покупателей.</em></h2><p data-i18n="luckyText">Проверяйте удачу и выигрывайте приятные бонусы от ChinaExpress. Один шанс на пользователя в демо-версии.</p><button class="btn btn-gold" id="spinBtn" data-i18n="spin">Испытать удачу <span>✧</span></button><small class="lucky-note" data-i18n="luckyNote">Демо-розыгрыш. Реальные призы и правила определяет компания.</small></div><div class="wheel-wrap"><div class="wheel-pointer"></div><div class="wheel" id="wheel"><div class="wheel-label label1">5%</div><div class="wheel-label label2">FREE</div><div class="wheel-label label3">10%</div><div class="wheel-label label4">GIFT</div><div class="wheel-label label5">3%</div><div class="wheel-label label6">BONUS</div><div class="wheel-center">CE</div></div><div class="wheel-shadow"></div></div></div></section>
+
+    <section class="section faq-section"><div class="section-heading"><div><div class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span><span>FAQ</span></div><h2 data-i18n="faqTitle">Частые <em>вопросы.</em></h2></div><p data-i18n="faqDesc">Коротко ответили на то, что важно знать перед первой отправкой.</p></div><div class="faq-list"><details><summary data-i18n="faq1q">Как получить адрес склада в Китае?<span>+</span></summary><p data-i18n="faq1a">Создайте аккаунт и обратитесь к менеджеру. В реальном сервисе персональный адрес будет доступен в вашем профиле.</p></details><details><summary data-i18n="faq2q">Как узнать, где находится посылка?<span>+</span></summary><p data-i18n="faq2a">Введите ваш трек-номер в разделе отслеживания. В этом прототипе доступен демонстрационный номер CE2026-001.</p></details><details><summary data-i18n="faq3q">Можно ли заказать доставку домой?<span>+</span></summary><p data-i18n="faq3a">Да, сохраните адрес в личном кабинете. Доступность доставки до двери зависит от зоны обслуживания.</p></details></div></section>
+  </main>
+
+  <footer class="footer"><div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 40 40"><path d="M5 22.5 20 6l15 16.5-15 11z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 22h16M20 14v16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span><span>China<span class="brand-light">Express</span><small>LOGISTICS • SINCE 2026</small></span></a><p data-i18n="footerText">Делаем покупки из Китая ближе и удобнее.</p><div class="footer-links"><a href="#services" data-i18n="navServices">Услуги</a><a href="#tracking" data-i18n="navTracking">Отслеживание</a><a href="#reviews" data-i18n="navReviews">Отзывы</a></div></div><div class="footer-bottom"><span>© 2026 ChinaExpress. <span data-i18n="rights">Все права защищены.</span></span><span data-i18n="prototype">Концепт сайта • Frontend prototype</span></div></footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="closeModal" aria-label="Close">×</button><div class="modal-kicker">CHINAEXPRESS / <span id="modalKicker">ACCOUNT</span></div><h2 id="modalTitle">Личный кабинет</h2><div id="modalBody"></div></section>
+  </div>
+  <script src="app.js"></script>
 </body>
 </html>
